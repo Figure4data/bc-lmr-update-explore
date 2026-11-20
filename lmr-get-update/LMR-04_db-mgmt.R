@@ -16,7 +16,7 @@ dbx_list_tables()
 lmrtools::list_tables()
 
 ## DATA
-# lmrtools version
+# lmrtools version (incl all quarter/date cols, short names)
 lt_data_all <- lmrtools::fetch_lmr_complete_filter(replace = TRUE)
 # apply filters if desired
 lt_data_filter <- lmrtools::fetch_lmr_complete_filter(replace = TRUE,
@@ -28,7 +28,7 @@ lt_data_filter <- lmrtools::fetch_lmr_complete_filter(replace = TRUE,
 # fetch data in main table
 lmr_main <- dbx_fetch_basic()
 # fetch data in main table with filters
-lmr_main_filt <- dbx_fetch_basic_filter()
+lmr_main_filt <- dbx_fetch_filtered() 
 
 # fetch data inlmr data with qtrs info
 lmr_main_qtrs <- dbx_fetch_join_qtrs()
