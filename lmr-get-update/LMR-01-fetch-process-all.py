@@ -107,8 +107,21 @@ def main():
         # Initialize extractor
         extractor = LMRExtractor()
         
-        # 1. SELECT PDF FILE INTERACTIVELY
-        filename, filepath = select_pdf_file(extractor.input_folder)
+        # 1. SELECT PDF FILE
+        # - optional CLI arg: PDF filename (in input/) or path -> non-interactive run
+        #   e.g. uv run python LMR-01-fetch-process-all.py Liquor_Market_Review_F26_27_Q2_September_2026.pdf
+        # - no arg: choose interactively from list
+        if len(sys.argv) > 1:
+            arg_path = Path(sys.argv[1])
+            if not arg_path.exists():
+                arg_path = extractor.input_folder / sys.argv[1]
+            if not arg_path.exists():
+                logger.error(f"PDF not found: {sys.argv[1]}")
+                return 1
+            filename, filepath = arg_path.name, str(arg_path)
+            print(f"\nSelected: {filename}")
+        else:
+            filename, filepath = select_pdf_file(extractor.input_folder)
         filename_base = filename.replace('.pdf', '')
         filename_base = filename_base.replace('Liquor Market Review', 'LMR')
         logger.info(f"Processing file: {filename}")

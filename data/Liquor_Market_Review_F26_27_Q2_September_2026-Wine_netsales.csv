@@ -1,0 +1,114 @@
+cat_type,category,subcategory,FY2026Q2,FY2026Q3,FY2026Q4,FY2027Q1,FY2027Q2
+Wine,Argentina Wine,Argentina Red Wine,6252204.0,8670306.0,7020932.0,6447685.0,7036752.0
+Wine,Argentina Wine,Argentina Rose Wine,98803.0,47368.0,39490.0,103026.0,70608.0
+Wine,Argentina Wine,Argentina Sparkling Wine,14013.0,9768.0,14508.0,10196.0,20562.0
+Wine,Argentina Wine,Argentina White Wine,980794.0,1176097.0,1200250.0,1553701.0,1800156.0
+Wine,Australia Wine,Australia Fruit and Dessert Wine,390.0,313.0,192.0,192.0,385.0
+Wine,Australia Wine,Australia Red Wine,6024120.0,8119283.0,7518088.0,6383244.0,6407557.0
+Wine,Australia Wine,Australia Rose Wine,295024.0,286938.0,283084.0,292446.0,318251.0
+Wine,Australia Wine,Australia Sparkling Wine,683528.0,923722.0,615717.0,708013.0,647209.0
+Wine,Australia Wine,Australia White Wine,4691970.0,4320228.0,4082232.0,4675863.0,4384554.0
+Wine,Austria Wine,Austria Fruit and Dessert Wine,2887.0,2994.0,4554.0,5474.0,3975.0
+Wine,Austria Wine,Austria Red Wine,33910.0,36523.0,49005.0,43130.0,40045.0
+Wine,Austria Wine,Austria Rose Wine,10115.0,6461.0,7257.0,19302.0,20048.0
+Wine,Austria Wine,Austria Sparkling Wine,7701.0,3407.0,5327.0,2939.0,4761.0
+Wine,Austria Wine,Austria White Wine,129457.0,102762.0,134511.0,151897.0,129699.0
+Wine,Bulgaria Wine,Bulgaria Red Wine,0.0,0.0,0.0,0.0,0.0
+Wine,Bulgaria Wine,Bulgaria White Wine,0.0,0.0,0.0,0.0,0.0
+Wine,Canada - BC,Canada - BC Dessert Wine,320342.0,200557.0,110465.0,115863.0,306606.0
+Wine,Canada - BC,Canada - BC Fruit Wine,1572826.0,1505417.0,715164.0,990278.0,1424827.0
+Wine,Canada - BC,Canada - BC Ice Wine,1042106.0,766423.0,440050.0,563199.0,1209641.0
+Wine,Canada - BC,Canada - BC Red Wine,65312310.0,81249195.0,50290170.0,50764228.0,58538347.0
+Wine,Canada - BC,Canada - BC Rose Wine,12822178.0,7528675.0,6255656.0,11854586.0,13239979.0
+Wine,Canada - BC,Canada - BC Sparkling Wine,8394264.0,9420289.0,4113061.0,5128614.0,7129090.0
+Wine,Canada - BC,Canada - BC White Wine,61430593.0,59756668.0,44078509.0,53737334.0,59447924.0
+Wine,Canada - Other,Canada - Other Dessert Wine,9262.0,11580.0,2164.0,7007.0,8530.0
+Wine,Canada - Other,Canada - Other Fruit Wine,126.0,0.0,0.0,0.0,0.0
+Wine,Canada - Other,Canada - Other Ice Wine,1442645.0,901729.0,1058456.0,1015476.0,1131444.0
+Wine,Canada - Other,Canada - Other Red Wine,461493.0,460017.0,365380.0,265348.0,425001.0
+Wine,Canada - Other,Canada - Other Rose Wine,83475.0,48531.0,53283.0,52017.0,50801.0
+Wine,Canada - Other,Canada - Other Sparkling Wine,712458.0,874378.0,599644.0,696465.0,701606.0
+Wine,Canada - Other,Canada - Other White Wine,618864.0,508121.0,484767.0,446937.0,532478.0
+Wine,Chile Wine,Chile Fruit and Dessert Wine,491.0,1180.0,341.0,173.0,693.0
+Wine,Chile Wine,Chile Red Wine,7019516.0,8149461.0,7798204.0,6919173.0,6267736.0
+Wine,Chile Wine,Chile Rose Wine,791694.0,207713.0,322415.0,621753.0,574452.0
+Wine,Chile Wine,Chile Sparkling Wine,28234.0,49461.0,40486.0,26972.0,34815.0
+Wine,Chile Wine,Chile White Wine,3840767.0,3457933.0,3909531.0,4180066.0,3886817.0
+Wine,China Wine,China Fruit and Dessert Wine,1704.0,11209.0,9504.0,6183.0,5291.0
+Wine,China Wine,China Red Wine,376.0,376.0,24391.0,3432.0,1073.0
+Wine,China Wine,China White Wine,0.0,501.0,304.0,1738.0,358.0
+Wine,Fortified Wine,Other Fortified Domestic Wine,881747.0,793487.0,534222.0,445591.0,612680.0
+Wine,Fortified Wine,Other Fortified Import Wine,298935.0,440458.0,409567.0,293240.0,327970.0
+Wine,Fortified Wine,Port Wine,497523.0,1026132.0,583622.0,481467.0,514345.0
+Wine,Fortified Wine,Sherry Wine,209093.0,340454.0,314317.0,281460.0,234755.0
+Wine,Fortified Wine,Vermouth Wine,883546.0,1054026.0,888720.0,961924.0,930833.0
+Wine,France Wine,France Champagne Wine,4662635.0,7441699.0,3935837.0,4717692.0,4610622.0
+Wine,France Wine,France Fruit and Dessert Wine,18218.0,25057.0,16811.0,21709.0,44683.0
+Wine,France Wine,France Red Wine,10841950.0,9220436.0,8662682.0,9035686.0,10290314.0
+Wine,France Wine,France Rose Wine,5031569.0,1934306.0,2170793.0,4758874.0,5322437.0
+Wine,France Wine,France Sparkling Wine,970455.0,1103766.0,830102.0,947223.0,938313.0
+Wine,France Wine,France White Wine,6062476.0,5867368.0,6026302.0,6259080.0,6878921.0
+Wine,Georgia Wine,Georgia Red Wine,68982.0,80182.0,109095.0,54508.0,70853.0
+Wine,Georgia Wine,Georgia Rose Wine,345.0,173.0,1206.0,1030.0,2116.0
+Wine,Georgia Wine,Georgia Sparkling Wine,1018.0,667.0,441.0,0.0,235.0
+Wine,Georgia Wine,Georgia White Wine,16927.0,16440.0,18492.0,16486.0,15777.0
+Wine,Germany Wine,Germany Fruit and Dessert Wine,0.0,0.0,0.0,0.0,0.0
+Wine,Germany Wine,Germany Red Wine,62716.0,30334.0,60721.0,42593.0,67364.0
+Wine,Germany Wine,Germany Rose Wine,3118.0,158.0,2363.0,4816.0,1167.0
+Wine,Germany Wine,Germany Sparkling Wine,543725.0,894834.0,464448.0,564061.0,488453.0
+Wine,Germany Wine,Germany White Wine,859880.0,917809.0,796827.0,791246.0,882286.0
+Wine,Greece Wine,Greece Fruit and Dessert Wine,0.0,409.0,3744.0,2341.0,205.0
+Wine,Greece Wine,Greece Red Wine,109557.0,107490.0,122225.0,107002.0,106084.0
+Wine,Greece Wine,Greece Rose Wine,17198.0,8565.0,9518.0,21348.0,13163.0
+Wine,Greece Wine,Greece Sparkling Wine,1387.0,5031.0,2105.0,5276.0,7276.0
+Wine,Greece Wine,Greece White Wine,177220.0,94513.0,125875.0,148362.0,161566.0
+Wine,Hungary Wine,Hungary Fruit and Dessert Wine,21582.0,27743.0,27036.0,16318.0,17104.0
+Wine,Hungary Wine,Hungary Red Wine,16158.0,25938.0,9780.0,6292.0,4855.0
+Wine,Hungary Wine,Hungary Rose Wine,110.0,0.0,219.0,0.0,0.0
+Wine,Hungary Wine,Hungary Sparkling Wine,91588.0,70856.0,54859.0,66520.0,55747.0
+Wine,Hungary Wine,Hungary White Wine,106986.0,91026.0,88350.0,67982.0,88599.0
+Wine,Israel Wine,Israel Red Wine,24704.0,30173.0,30121.0,33669.0,30730.0
+Wine,Israel Wine,Israel Rose Wine,2435.0,1624.0,5413.0,2062.0,1352.0
+Wine,Israel Wine,Israel White Wine,8330.0,5585.0,8872.0,7945.0,8446.0
+Wine,Italy Wine,Italy Fruit and Dessert Wine,12636.0,18276.0,9145.0,10544.0,12982.0
+Wine,Italy Wine,Italy Red Wine,12451763.0,17807271.0,14587916.0,12578858.0,13048712.0
+Wine,Italy Wine,Italy Rose Wine,485891.0,239269.0,293792.0,488380.0,609531.0
+Wine,Italy Wine,Italy Sparkling Wine,2397870.0,2164610.0,1822498.0,2093142.0,2291831.0
+Wine,Italy Wine,Italy White Wine,6693733.0,5865054.0,5862888.0,6840312.0,6717514.0
+Wine,Italy Wine,Prosecco Wine,7985004.0,9988389.0,5980057.0,7937982.0,8395067.0
+Wine,New Zealand Wine,New Zealand Fruit and Dessert Wine,0.0,0.0,0.0,0.0,0.0
+Wine,New Zealand Wine,New Zealand Red Wine,593885.0,766605.0,578947.0,616325.0,544279.0
+Wine,New Zealand Wine,New Zealand Rose Wine,433715.0,205822.0,203204.0,479618.0,357861.0
+Wine,New Zealand Wine,New Zealand Sparkling Wine,92835.0,142399.0,84547.0,52377.0,67709.0
+Wine,New Zealand Wine,New Zealand White Wine,14186490.0,13649798.0,10876143.0,14911548.0,13370213.0
+Wine,Other Country Wine,Other Country Fruit and Dessert Wine,252498.0,253277.0,301943.0,230054.0,214817.0
+Wine,Other Country Wine,Other Country Red Wine,73677.0,90336.0,159832.0,100787.0,102076.0
+Wine,Other Country Wine,Other Country Rose Wine,25737.0,11364.0,14264.0,17265.0,18812.0
+Wine,Other Country Wine,Other Country Sparkling Wine,26453.0,27140.0,27687.0,20060.0,17933.0
+Wine,Other Country Wine,Other Country White Wine,61227.0,43207.0,83451.0,67623.0,70580.0
+Wine,Other Style Wine,Aperitif And Flavoured Wine,51340.0,73759.0,54517.0,54061.0,451955.0
+Wine,Other Style Wine,Mead,277029.0,237429.0,151480.0,158370.0,264621.0
+Wine,Other Style Wine,Rice Wine,49878.0,54436.0,64465.0,45926.0,44225.0
+Wine,Portugal Wine,Portugal Fruit and Dessert Wine,2165.0,6379.0,1905.0,3270.0,7761.0
+Wine,Portugal Wine,Portugal Red Wine,1055928.0,1102932.0,1361165.0,1084232.0,1096226.0
+Wine,Portugal Wine,Portugal Rose Wine,344263.0,162017.0,185939.0,349433.0,248159.0
+Wine,Portugal Wine,Portugal Sparkling Wine,3048.0,1952.0,4557.0,3699.0,10249.0
+Wine,Portugal Wine,Portugal White Wine,645575.0,427497.0,547082.0,665222.0,780252.0
+Wine,Sake,Japan Sake,2661300.0,2726700.0,3081342.0,2537466.0,2665173.0
+Wine,Sake,Other Country Sake,186512.0,158071.0,96519.0,140893.0,180469.0
+Wine,Sake,USA Sake,80677.0,34077.0,27482.0,9588.0,5725.0
+Wine,South Africa Wine,South Africa Fruit and Dessert Wine,0.0,108.0,917.0,382.0,153.0
+Wine,South Africa Wine,South Africa Red Wine,594544.0,845716.0,836728.0,559123.0,712288.0
+Wine,South Africa Wine,South Africa Rose Wine,41771.0,23010.0,27825.0,37392.0,37507.0
+Wine,South Africa Wine,South Africa Sparkling Wine,5403.0,6580.0,4229.0,6597.0,928.0
+Wine,South Africa Wine,South Africa White Wine,1046227.0,867359.0,939574.0,916653.0,1162201.0
+Wine,Spain Wine,Spain Fruit and Dessert Wine,12691.0,10519.0,9147.0,10596.0,15973.0
+Wine,Spain Wine,Spain Red Wine,3650221.0,4189922.0,4182738.0,3486220.0,3533688.0
+Wine,Spain Wine,Spain Rose Wine,385394.0,234792.0,193022.0,251192.0,286932.0
+Wine,Spain Wine,Spain Sparkling Wine,1291905.0,1721113.0,1132113.0,1082479.0,1294109.0
+Wine,Spain Wine,Spain White Wine,810531.0,635457.0,603961.0,712457.0,705769.0
+Wine,USA Wine,USA Fruit and Dessert Wine,0.0,210.0,0.0,0.0,0.0
+Wine,USA Wine,USA Red Wine,5390502.0,6808057.0,4584703.0,4254188.0,3361314.0
+Wine,USA Wine,USA Rose Wine,301307.0,111249.0,82379.0,35606.0,19408.0
+Wine,USA Wine,USA Sparkling Wine,39229.0,38040.0,30031.0,14621.0,25713.0
+Wine,USA Wine,USA White Wine,1803406.0,1112466.0,1052038.0,888945.0,718015.0
