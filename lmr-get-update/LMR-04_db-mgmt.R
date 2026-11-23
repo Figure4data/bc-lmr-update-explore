@@ -21,7 +21,7 @@ lt_data_all <- lmrtools::fetch_lmr_complete_filter(replace = TRUE)
 # apply filters if desired
 lt_data_filter <- lmrtools::fetch_lmr_complete_filter(replace = TRUE,
                                                   min_end_qtr_dt = '2025-12-31',
-                                                  max_end_qtr_dt = '2026-06-30',
+                                                  max_end_qtr_dt = '2026-09-30',
                                                   cat_type = 'Beer')
 
 # only use if lmrtools NOT available:
