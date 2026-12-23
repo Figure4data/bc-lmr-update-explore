@@ -1,14 +1,14 @@
 ## VARIOUS FUNCTIONS FOR WORKING WITH LMR DATABASE 
-# PostgreSQL version
+# PostgreSQL version on NEON instead of AWS
+# SEVERAL OF THESE FUNCTIONS HAVE BEEN INCORPORATED INTO
+#  lmrtools PACKAGE - build out that package additionally as needed
+
 # - Fetch data
-# - Upload new LMR data gathered from pdf report to MySQL database
+# - Upload new LMR data gathered from pdf report to database
 # - Check data in database
 # - and more
 # - using 'dbx_' prefix to avoid confusion with other db functions
-# SEVERAL OF THESE FUNCTIONS HAVE BEEN INCORPORATED INTO
-#  lmrtools PACKAGE - build out that package additionally as needed
-# TROUBLESHOOTING: most common issue is with IP address security on AWS RDS instance
-# - make sure to allow access from your current IP address
+
 
 library(tidyverse)
 library(lubridate)
@@ -17,8 +17,6 @@ library(glue)
 library(readr) ## for easy conversion of $ characters to numeric
 library(RPostgres) ## for PostgreSQL
 library(dotenv)
-
-## Source from LMR_db_upload.R (or elsewhere) for convenience/functional
 
 ## credentials #### 
 # using dotenv pkg and .env file
@@ -36,17 +34,16 @@ library(dotenv)
 readRenviron('.env')
 
 ## Set connection string for easy use
-# Define this once - use anywhere
-# if connection issues: ensure your current IP address is allowed in AWS RDS security settings
 #! lmrtools package
+# Neon PostgreSQL connection function - as of Jan 2027 use this for db connections
 dbx_get_con <- function() {
   dbConnect(
     RPostgres::Postgres(),
-    dbname   = Sys.getenv("AWS_DB_NAME_PG"),
-    host     = Sys.getenv('AWS_ENDPT_PG'),
-    user     = Sys.getenv("AWS_USER_PG"),
-    password = Sys.getenv("AWS_PWD_PG"),
-    port     = as.numeric(Sys.getenv("AWS_PORT_PG"))
+    dbname   = Sys.getenv("N_DB_NAME_PG"),
+    host     = Sys.getenv("N_ENDPT_PG"),
+    user     = Sys.getenv("N_USER_PG"),
+    password = Sys.getenv("N_PWD_PG"),
+    port     = as.numeric(Sys.getenv("N_PORT_PG"))
   )
 }
 
